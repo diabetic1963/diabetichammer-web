@@ -307,3 +307,12 @@ footer>small{grid-column:1/-1}
     object-position:center;
   }
 }
+
+
+/* Galeria kepeinek szorosabb elrendezese */
+.journey-gallery{gap:6px}
+@media(max-width:760px){
+  .journey-gallery{gap:5px}
+  .personal-gallery{padding-top:34px;padding-bottom:34px}
+  .gallery-heading{margin-bottom:14px}
+}

@@ -206,3 +206,34 @@ footer>small{grid-column:1/-1}
   .journey-gallery .journey-photo{aspect-ratio:4/5}
   .journey-gallery .journey-photo img{height:100%;object-fit:cover}
 }
+
+
+/* Egységes szekcióhatárok és belső igazítás */
+.section{
+  width:100%;
+  max-width:1240px;
+  padding-left:35px;
+  padding-right:35px;
+}
+.daily-inner{
+  width:100%;
+  max-width:1240px;
+  padding-left:35px;
+  padding-right:35px;
+}
+.contact-section,
+.achievement-section{
+  width:100%;
+  max-width:none;
+  padding-left:max(35px,calc((100% - 1170px)/2));
+  padding-right:max(35px,calc((100% - 1170px)/2));
+}
+@media(max-width:760px){
+  .section,
+  .daily-inner,
+  .contact-section,
+  .achievement-section{
+    padding-left:22px;
+    padding-right:22px;
+  }
+}
